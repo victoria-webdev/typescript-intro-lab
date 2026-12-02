@@ -10,9 +10,9 @@ console.log(getBookInfo(title, author));
 
 function getAvailabilityMessage(isAvailable: boolean): string {
     if (isAvailable) {
-        return "Book available";
+        return "Book is available";
     } else {
-        return "Book borrowed";
+        return "Book is borrowed";
     }
 }
 
